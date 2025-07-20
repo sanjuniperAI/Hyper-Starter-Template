@@ -1,0 +1,98 @@
+/*
+ * @version v1.0.0
+ * Global Styles and Branding System
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS Custom Properties for Branding */
+:root {
+  --color-primary: #3b82f6;
+  --color-secondary: #6366f1;
+  --color-background: #ffffff;
+  --color-surface: #f8fafc;
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748b;
+  --font-primary: 'Inter', sans-serif;
+  --font-secondary: 'Inter', sans-serif;
+  
+  /* Button colors */
+  --button-primary-bg: #3b82f6;
+  --button-primary-text: #ffffff;
+  --button-primary-hover-bg: #2563eb;
+  --button-primary-hover-text: #ffffff;
+  --button-secondary-bg: #f8fafc;
+  --button-secondary-text: #0f172a;
+  --button-secondary-hover-bg: #e2e8f0;
+  --button-secondary-hover-text: #0f172a;
+  --button-secondary-border: #e2e8f0;
+}
+
+/* Apply branding fonts */
+body {
+  font-family: var(--font-primary);
+}
+
+/* Branding color utilities */
+.bg-brand-primary { background-color: var(--color-primary); }
+.bg-brand-secondary { background-color: var(--color-secondary); }
+.bg-brand-surface { background-color: var(--color-surface); }
+.text-brand-primary { color: var(--color-text-primary); }
+.text-brand-secondary { color: var(--color-text-secondary); }
+.text-brand-muted { color: var(--color-text-muted); }
+.border-brand-primary { border-color: var(--color-primary); }
+
+/* Button branding utilities */
+.btn-brand-primary {
+  background-color: var(--button-primary-bg);
+  color: var(--button-primary-text);
+}
+
+.btn-brand-primary:hover {
+  background-color: var(--button-primary-hover-bg);
+  color: var(--button-primary-hover-text);
+}
+
+.btn-brand-secondary {
+  background-color: var(--button-secondary-bg);
+  color: var(--button-secondary-text);
+  border-color: var(--button-secondary-border);
+}
+
+.btn-brand-secondary:hover {
+  background-color: var(--button-secondary-hover-bg);
+  color: var(--button-secondary-hover-text);
+}
+
+/* Ensure smooth theme transitions */
+* {
+  transition-property: background-color, border-color, color;
+  transition-duration: 200ms;
+  transition-timing-function: ease-in-out;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-light-surface dark:bg-dark-surface;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-light-border dark:bg-dark-border rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-light-text-muted dark:bg-dark-text-muted;
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}

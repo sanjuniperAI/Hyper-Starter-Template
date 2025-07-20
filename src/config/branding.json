@@ -1,0 +1,79 @@
+{
+  "_description": "White-label branding configuration for your app",
+  "_documentation": "See BRANDING.md for complete documentation and examples",
+  "app": {
+    "name": "MY AI APP",
+    "subtitle": "Your Personalized Experience",
+    "icon": {
+      "type": "image",
+      "name": "https://static.vecteezy.com/system/resources/previews/004/191/267/large_2x/exercise-color-icon-man-workout-gym-activity-athlete-with-dumbell-training-and-bodybuilding-personal-coach-healthcare-physical-wellness-person-stretching-isolated-illustration-vector.jpg",
+      "_note": "Use 'lucide' for Lucide icons or 'image' for custom images. See BRANDING.md for popular icon options."
+    }
+  },
+  "fonts": {
+    "google": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+    "primary": "Inter, sans-serif",
+    "secondary": "Inter, sans-serif",
+    "_note": "Change Google Fonts link and font families. See BRANDING.md for popular font options."
+  },
+  "colors": {
+    "primary": "#000000",
+    "secondary": "#6366f1",
+    "background": "#ffffff",
+    "surface": "#f8fafc",
+    "text": {
+      "primary": "#0f172a",
+      "secondary": "#475569",
+      "muted": "#64748b"
+    },
+    "_note": "Use hex codes (#ffffff) or CSS color names. See BRANDING.md for color palette ideas."
+  },
+  "buttons": {
+    "primary": {
+      "background": "#000000",
+      "text": "#ffffff",
+      "hoverBackground": "#2563eb",
+      "hoverText": "#ffffff"
+    },
+    "secondary": {
+      "background": "#f8fafc",
+      "text": "#0f172a",
+      "hoverBackground": "#e2e8f0",
+      "hoverText": "#0f172a",
+      "border": "#e2e8f0"
+    },
+    "_note": "Button colors for primary and secondary variants. Use hex codes or CSS color names."
+  },
+  "backgrounds": {
+    "_note": "Supports 'color', 'gradient', 'image', and 'video' types with optional overlays. See BRANDING.md for examples.",
+    "mobile": {
+      "type": "video",
+      "value": "https://videos.pexels.com/video-files/6254849/6254849-uhd_1440_2560_30fps.mp4",
+      "overlay": {
+        "type": "color",
+        "value": "rgba(0,0,0,0.3)",
+        "blur": 2
+      }
+    },
+    "desktop": {
+      "left": {
+        "type": "video",
+        "value": "https://videos.pexels.com/video-files/6254849/6254849-uhd_1440_2560_30fps.mp4",
+        "overlay": {
+          "type": "gradient",
+          "value": "linear-gradient(to bottom, rgba(59,130,246,0.2) 0%, rgba(0,0,0,0.4) 100%)",
+          "blur": 1
+        }
+      },
+      "right": {
+        "type": "color",
+        "value": "#000000",
+        "overlay": {
+          "type": "gradient",
+          "value": "linear-gradient(135deg, rgba(0,0,0,0.4) 0%, rgba(59,130,246,0.2) 100%)",
+          "blur": 1
+        }
+      }
+    }
+  }
+}

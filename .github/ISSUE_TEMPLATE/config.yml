@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Documentation
+    url: https://github.com/your-username/hyper-starter-template/tree/main/docs
+    about: Check our comprehensive documentation for setup and customization guides
+  - name: 💬 Discussions
+    url: https://github.com/your-username/hyper-starter-template/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: 🔗 HYPER Support
+    url: https://hyper.sanjuniper.ai
+    about: For HYPER-specific issues, contact HYPER support directly

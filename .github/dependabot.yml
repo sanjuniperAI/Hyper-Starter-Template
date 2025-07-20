@@ -1,0 +1,43 @@
+version: 2
+updates:
+  # Enable version updates for npm
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+    open-pull-requests-limit: 10
+    reviewers:
+      - "@yourorg/maintainers"
+    assignees:
+      - "@yourorg/maintainers"
+    commit-message:
+      prefix: "npm"
+      include: "scope"
+    # Group dependency updates
+    groups:
+      react-ecosystem:
+        patterns:
+          - "react*"
+          - "@types/react*"
+      build-tools:
+        patterns:
+          - "vite*"
+          - "eslint*"
+          - "typescript*"
+          - "@vitejs/*"
+      ui-libraries:
+        patterns:
+          - "tailwindcss*"
+          - "framer-motion*"
+          - "lucide-react*"
+
+  # Enable version updates for GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+    open-pull-requests-limit: 5

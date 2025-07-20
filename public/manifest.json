@@ -1,0 +1,29 @@
+{
+  "name": "Hyper Starter App",
+  "short_name": "Hyper App",
+  "description": "A production-ready app starter template built with React, Vite, and Supabase integration",
+  "icons": [
+    {
+      "src": "/hyper_assets/icon-light.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/hyper_assets/icon-light.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "categories": ["productivity", "utilities"],
+  "lang": "en",
+  "dir": "ltr",
+  "_dynamic": "This manifest will be overridden by branding.json values at runtime"
+}
